@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>E-comercy - roupas</title>
+  </head>
+  <body>
+    <!DOCTYPE html>
+    <html lang="pt-BR">
+      <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width,initial-scale=1" />
+        <title>Catálogo - Loja</title>
+        <link
+          href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+          rel="stylesheet"
+        />
+        <link rel="stylesheet" href="css/styles.css" />
+      </head>
+      <body>
+        <header
+          id="header"
+          class="navbar navbar-expand-lg navbar-light bg-light"
+        >
+          <div class="container">
+            <a id="brand" class="navbar-brand" href="index.html">Minha Loja</a
+            ><!--endereço-->
+            <form id="search-form" class="d-flex ms-auto" role="search">
+              <!-- melhorar busca-->
+              <input
+                id="search-input"
+                class="form-control me-2"
+                type="search"
+                placeholder="Buscar produtos"
+                aria-label="Buscar"
+              />
+              <button
+                id="search-btn"
+                class="btn btn-outline-primary"
+                type="submit"
+              >
+                Buscar
+              </button>
+            </form>
+            <a id="cart-link" class="btn btn-primary ms-3" href="cart.html"
+              >Carrinho <span id="cart-count">0</span></a
+            >
+          </div>
+        </header>
+
+        <main class="container my-4">
+          <section id="filters" class="mb-3 row">
+            <div class="col-md-4">
+              <label for="category-select" class="form-label"
+                >Filtrar por categoria</label
+              >
+              <select id="category-select" class="form-select">
+                <option value="">Todas</option>
+                <option value=""></option>
+                <option value=""></option>
+                <option value=""></option>
+              </select>
+            </div>
+
+            <div class="col-md-8 d-flex align-items-end justify-content-end">
+              <button id="refresh-products" class="btn btn-secondary">
+                Atualizar produtos
+              </button>
+            </div>
+          </section>
+
+          <section id="product-catalog" aria-live="polite">
+            <div id="catalog-grid" class="row g-3">
+              <!-- cards -->
+            </div>
+            <div id="catalog-empty" class="text-center text-muted my-5 d-none">
+              Nenhum produto encontrado.
+            </div>
+          </section>
+        </main>
+
+        <footer id="footer" class="text-center py-3">© Minha Loja</footer>
+
+        <script type="module" src="js/script.js"></script>
+        <script type="module" src="js/api.js"></script>
+        <script type="module" src="js/catalog.js"></script>
+      </body>
+    </html>
+  </body>
+</html>
